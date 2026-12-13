@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="72" viewBox="0 0 450 72" font-family="Segoe UI,Arial,sans-serif"><title>Мобильное меню</title><style>
+@media(prefers-reduced-motion:reduce){g{animation:none!important}}
+@keyframes clouds{50%{transform:translateX(42px)}}
+@keyframes glint{0%,100%,49%,56%{opacity:1}50%,54%{opacity:.42}52%{opacity:.92}}
+@keyframes wave{50%{transform:translate(7px,2px);opacity:.28}}
+@keyframes rain{to{transform:translate(-28px,82px)}}
+@keyframes cat{0%,40%,100%{transform:rotate(0)}50%,70%{transform:rotate(-17deg)}}
+@keyframes smoke{0%{opacity:0;transform:translateY(6px)}30%{opacity:.8}100%{opacity:0;transform:translate(9px,-32px)}}
+@keyframes hop{0%,40%,100%{transform:translate(0,0)}50%{transform:translate(8px,-21px)}60%{transform:translate(18px,0)}75%{transform:translate(18px,0)}}
+@keyframes run{from{transform:translateX(160px)}to{transform:translateX(-30px)}}
+@keyframes trace{to{stroke-dashoffset:-330}}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(76px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+@keyframes fall{0%{transform:translate(0,-32px) rotate(0)}30%{transform:translate(-60px,89px) rotate(135deg)}60%{transform:translate(-31px,185px) rotate(240deg)}100%{transform:translate(-132px,402px) rotate(500deg)}}
+@keyframes boat{from{transform:translateX(-160px)}to{transform:translateX(1100px)}}
+@keyframes bob{50%{transform:rotate(2deg) translateY(3px)}}
+@keyframes fly{0%,20%{opacity:0;transform:translate(0)}24%{opacity:1}32%,100%{opacity:0;transform:translate(-190px,75px)}}
+@keyframes blink{0%,44%,47%,100%{opacity:1}45%,46%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:240}26%,100%{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#131428"/><stop offset=".48" stop-color="#683653"/><stop offset=".83" stop-color="#ff9e9d"/></linearGradient><linearGradient id="veil"><stop stop-color="#0b0c19"/><stop offset="1" stop-color="#0b0c19" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ff9e9d" stop-opacity=".48"/><stop offset="1" stop-color="#ff9e9d" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="450" height="72" rx="16"/></clipPath><clipPath id="screen"><rect width="146" height="100" rx="12"/></clipPath></defs><g clip-path="url(#frame)"><rect x="0" y="0" width="450" height="72" rx="0" fill="#0b0c19"/><path d="M17 37H39m-9-9 9 9-9 9" fill="none" stroke="#ff9e9d" stroke-width="3"/><text x="55" y="44" font-size="23" fill="#fff0e3" font-weight="600" >Мобильное меню</text><path d="M371 36H449" fill="none" stroke="#ff9e9d" stroke-width="2"/><circle cx="397" cy="36" r="7" fill="#ff9e9d"/><circle cx="397" cy="36" r="3" fill="#0b0c19"/></g></svg>

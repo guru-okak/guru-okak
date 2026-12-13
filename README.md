@@ -1,14 +1,18 @@
-<img width="100%" src="./ink.svg" alt="DablYu — сайты и браузерные игры. Ночной поезд под розовой луной.">
+<img width="100%" src="./ink.svg" alt="DablYu — сайты и браузерные игры. Ночной поезд на мосту.">
 
-<picture><source media="(max-width: 760px)" srcset="./stack-m.svg"><img src="./stack.svg" width="100%" alt="Делаю сайты и браузерные игры. React, Vue, TypeScript, Supabase, Git."></picture>
+<a href="https://github.com/guru-okak?tab=repositories"><picture><source media="(max-width: 760px)" srcset="./studio-small.svg"><img src="./studio.svg" width="100%" alt="За работой. Делаю сайты и браузерные игры. В одном проекте ИИ судит игроков, в другом мастер принимает технику и отправляет клиенту смету. React, Vue, TypeScript, Git. Все проекты"></picture></a>
 
-<a href="https://github.com/guru-okak/lethal-absurdity"><picture><source media="(max-width: 760px)" srcset="./p0-m.svg"><img src="./p0.svg" width="100%" alt="Lethal Absurdity — Игра для компании с ИИ в роли судьи. React  ·  Supabase"></picture></a>
+<a href="https://github.com/guru-okak/lethal-absurdity"><picture><source media="(max-width: 760px)" srcset="./play-small.svg"><img src="./play.svg" width="100%" alt="Lethal Absurdity. Игроки придумывают, как выбраться из абсурдной ситуации. ИИ решает, чей план сработал. В «Зеркальном мире» здравый смысл только мешает. React, Supabase, Web Speech. Репозиторий игры"></picture></a>
 
-<a href="https://github.com/guru-okak/TechGURU"><picture><source media="(max-width: 760px)" srcset="./p1-m.svg"><img src="./p1.svg" width="100%" alt="TechGURU — От заявки на ремонт до выдачи техники. Vue 3  ·  TypeScript  ·  Workers"></picture></a>
+<a href="https://github.com/guru-okak/lethal-absurdity/blob/main/src/types/events.js"><img width="49%" src="./link10.svg" alt="Правила раундов"></a> <a href="https://github.com/guru-okak/lethal-absurdity/blob/main/src/hooks/useSupabaseRealtime.js"><img width="49%" src="./link12.svg" alt="Мультиплеер"></a> 
 
-[![Открыть сайт TechGURU](./demo.svg)](https://techguru.techguru-w.workers.dev/)
+<a href="https://github.com/guru-okak/TechGURU"><picture><source media="(max-width: 760px)" srcset="./repair-small.svg"><img src="./repair.svg" width="100%" alt="TechGURU. Клиент показывает поломку на фото. Мастер оценивает ремонт и ждёт подтверждения сметы. В личном кабинете виден каждый этап работы. Vue 3, Workers, SQLite. Репозиторий сервиса"></picture></a>
 
-<a href="https://github.com/guru-okak/-elena-beauty-salon"><picture><source media="(max-width: 760px)" srcset="./p2-m.svg"><img src="./p2.svg" width="100%" alt="Салон «Елена» — Услуги и цены салона красоты в Москве. React  ·  Vite"></picture></a>
+<a href="https://techguru.techguru-w.workers.dev/"><img width="49%" src="./link20.svg" alt="Открыть сайт"></a> <a href="https://github.com/guru-okak/TechGURU/blob/main/docs/requests-api.md"><img width="49%" src="./link22.svg" alt="Как устроен API"></a> 
 
-<a href="https://github.com/guru-okak?tab=repositories"><picture><source media="(max-width: 760px)" srcset="./river-m.svg"><img src="./river.svg" width="100%" alt="Все репозитории"></picture></a>
+<a href="https://github.com/guru-okak/-elena-beauty-salon"><picture><source media="(max-width: 760px)" srcset="./flowers-small.svg"><img src="./flowers.svg" width="100%" alt="Салон «Елена». Сайт московского салона красоты. В каталоге четыре направления — от стрижек до солярия. На телефоне разделы собраны в компактное меню. React, Vite, CSS. Репозиторий сайта"></picture></a>
+
+<a href="https://github.com/guru-okak/-elena-beauty-salon/blob/main/src/components/Services/Services.jsx"><img width="49%" src="./link30.svg" alt="Каталог услуг"></a> <a href="https://github.com/guru-okak/-elena-beauty-salon/blob/main/src/components/Header/MobileMenu.jsx"><img width="49%" src="./link32.svg" alt="Мобильное меню"></a> 
+
+<a href="https://github.com/guru-okak?tab=repositories"><picture><source media="(max-width: 760px)" srcset="./pier-small.svg"><img src="./pier.svg" width="100%" alt="Все репозитории DablYu"></picture></a>
 
