@@ -1,14 +1,14 @@
-<img width="100%" src="./nightfall.jpg" alt="Ночной город и мосты под малиновой луной">
+<img src="./ink.svg" width="100%" alt="DablYu — сайты и браузерные игры. Ночной поезд на мосту под розовой луной.">
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./intro-small.svg">
-  <img width="100%" src="./intro.svg" alt="DablYu. Делаю сайты и браузерные игры. Люблю детали, которые оживляют интерфейс. Vue 3, React, TypeScript, Tailwind CSS, Git.">
-</picture>
+Делаю сайты и браузерные игры на **React** и **Vue**. Для серверной части использую **TypeScript**, **Cloudflare Workers** и **Supabase**.
 
 ### Избранные проекты
 
-[![TechGURU — Сервисный центр с онлайн-заявками и отслеживанием ремонта. Vue 3 · TypeScript · Cloudflare](./TechGURU.svg)](https://github.com/guru-okak/TechGURU)
+[**Lethal Absurdity**](https://github.com/guru-okak/lethal-absurdity)  ·  `React` `Supabase`  
+Игра для компании. Игроки придумывают выход из абсурдной ситуации, а ИИ выносит вердикт.
 
-[![Lethal Absurdity — Игра для компании, где ИИ выбирает победителя раунда. React · Supabase](./lethal-absurdity.svg)](https://github.com/guru-okak/lethal-absurdity)
+[**TechGURU**](https://github.com/guru-okak/TechGURU)  ·  `Vue 3` `TypeScript`  
+Заявки на ремонт техники, согласование сметы и отслеживание заказа. [Открыть сайт ↗](https://techguru.techguru-w.workers.dev/)
 
-[![Салон «Елена» — Сайт московского салона красоты с каталогом услуг. React · Vite](./-elena-beauty-salon.svg)](https://github.com/guru-okak/-elena-beauty-salon)
+[**Салон «Елена»**](https://github.com/guru-okak/-elena-beauty-salon)  ·  `React` `Vite`  
+Сайт московского салона красоты с каталогом услуг.
